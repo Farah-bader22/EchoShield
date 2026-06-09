@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+
+/* تخصيص الألوان والخطوط بأسلوب Tailwind v4 الجديد (CSS variables) */
+@theme {
+  --font-cairo: 'Cairo', sans-serif;
+  
+  --color-press-main: #ffffff;
+  --color-press-accent: #0284c7;  /* أزرق غرامرلي المحترف المريح */
+  --color-press-success: #10B981; /* أخضر الأمان */
+  --color-press-warning: #F59E0B; /* برتقالي كاشف للتنبيه */
+  --color-press-danger: #EF4444;  /* أحمر التضليل */
+  --color-press-bg-card: #f9fafb; /* الرمادي الفاتح النظيف جداً للخلفيات */
+}
+
+/* ضبط الاتجاه للعربي والخط الافتراضي للموقع كلو */
+@layer base {
+  html {
+    direction: rtl;
+  }
+  body {
+    font-family: var(--font-cairo);
+    background-color: var(--color-press-bg-card);
+  }
+}
